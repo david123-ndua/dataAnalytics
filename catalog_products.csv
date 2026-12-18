@@ -1,4 +1,4 @@
-﻿Product ID,Product Name,Date Posted,Price,Rating ,Availability,Catalogue Page,Product URL
+﻿Product ID,Product Name,Date Posted,Price,Rating,Availability,Catalogue Page,Product URL
 C108-00001,White Wooden Vase,Not displayed,41.4,4.5,In stock,1,https://practice.scrapingcentral.com/products/1-white-wooden-vase
 C108-00002,Indigo Bamboo Bowl,Not displayed,15.54,3.2,In stock,1,https://practice.scrapingcentral.com/products/2-indigo-bamboo-bowl
 C108-00003,Forest Cotton Stand,Not displayed,105.11,4.5,In stock,1,https://practice.scrapingcentral.com/products/3-forest-cotton-stand
@@ -8,7 +8,7 @@ C108-00006,Charcoal Cotton Shelf,Not displayed,6.05,2.8,In stock,1,https://pract
 C108-00007,Stone Cotton Bag,Not displayed,94.5,3.2,In stock,1,https://practice.scrapingcentral.com/products/7-stone-cotton-bag
 C108-00008,Green Walnut Mirror,Not displayed,33.73,3.6,In stock,1,https://practice.scrapingcentral.com/products/8-green-walnut-mirror
 C108-00009,Red Brass Lamp,Not displayed,86.02,4.7,In stock,1,https://practice.scrapingcentral.com/products/9-red-brass-lamp
-C108-00010,Stone Wooden Clock,Not displayed,54.04,3,In stock,1,https://practice.scrapingcentral.com/products/10-stone-wooden-clock
+C108-00010,Stone Wooden Clock,Not displayed,54.04,3.0,In stock,1,https://practice.scrapingcentral.com/products/10-stone-wooden-clock
 C108-00011,Green Wooden Cushion,Not displayed,85.04,4.4,In stock,1,https://practice.scrapingcentral.com/products/11-green-wooden-cushion
 C108-00012,Black Linen Lamp,Not displayed,27.13,3.6,In stock,1,https://practice.scrapingcentral.com/products/12-black-linen-lamp
 C108-00013,Sand Ceramic Bowl,Not displayed,104.96,3.1,In stock,2,https://practice.scrapingcentral.com/products/13-sand-ceramic-bowl
@@ -23,8 +23,8 @@ C108-00021,White Bamboo Desk,Not displayed,51.26,3.7,In stock,2,https://practice
 C108-00022,Red Leather Basket,Not displayed,71.8,3.8,In stock,2,https://practice.scrapingcentral.com/products/22-red-leather-basket
 C108-00023,White Linen Chair,Not displayed,115.1,4.8,In stock,2,https://practice.scrapingcentral.com/products/23-white-linen-chair
 C108-00024,Indigo Steel Stand,Not displayed,142.18,4.8,In stock,2,https://practice.scrapingcentral.com/products/24-indigo-steel-stand
-C108-00025,Black Oak Cushion,Not displayed,66.88,4,In stock,3,https://practice.scrapingcentral.com/products/25-black-oak-cushion
-C108-00026,Indigo Steel Cushion,Not displayed,126.84,5,In stock,3,https://practice.scrapingcentral.com/products/26-indigo-steel-cushion
+C108-00025,Black Oak Cushion,Not displayed,66.88,4.0,In stock,3,https://practice.scrapingcentral.com/products/25-black-oak-cushion
+C108-00026,Indigo Steel Cushion,Not displayed,126.84,5.0,In stock,3,https://practice.scrapingcentral.com/products/26-indigo-steel-cushion
 C108-00027,Blue Brass Lamp,Not displayed,48.26,3.9,In stock,3,https://practice.scrapingcentral.com/products/27-blue-brass-lamp
 C108-00028,Cream Linen Cushion,Not displayed,56.82,3.2,In stock,3,https://practice.scrapingcentral.com/products/28-cream-linen-cushion
 C108-00029,Green Linen Lamp,Not displayed,28.96,3.7,In stock,3,https://practice.scrapingcentral.com/products/29-green-linen-lamp
@@ -32,14 +32,14 @@ C108-00030,Red Brass Mug,Not displayed,126.75,4.5,In stock,3,https://practice.sc
 C108-00031,Red Cotton Plate,Not displayed,145.65,3.9,In stock,3,https://practice.scrapingcentral.com/products/31-red-cotton-plate
 C108-00032,Indigo Walnut Clock,Not displayed,88.61,3.1,In stock,3,https://practice.scrapingcentral.com/products/32-indigo-walnut-clock
 C108-00033,Red Brass Pen,Not displayed,37.52,4.8,In stock,3,https://practice.scrapingcentral.com/products/33-red-brass-pen
-C108-00034,Cream Steel Bag,Not displayed,125.7,5,In stock,3,https://practice.scrapingcentral.com/products/34-cream-steel-bag
+C108-00034,Cream Steel Bag,Not displayed,125.7,5.0,In stock,3,https://practice.scrapingcentral.com/products/34-cream-steel-bag
 C108-00035,Amber Leather Cushion,Not displayed,46.47,4.2,In stock,3,https://practice.scrapingcentral.com/products/35-amber-leather-cushion
-C108-00036,Stone Glass Shelf,Not displayed,66.39,3,In stock,3,https://practice.scrapingcentral.com/products/36-stone-glass-shelf
+C108-00036,Stone Glass Shelf,Not displayed,66.39,3.0,In stock,3,https://practice.scrapingcentral.com/products/36-stone-glass-shelf
 C108-00037,Slate Oak Cushion,Not displayed,100.95,4.8,In stock,4,https://practice.scrapingcentral.com/products/37-slate-oak-cushion
 C108-00038,Charcoal Ceramic Bag,Not displayed,97.84,3.3,In stock,4,https://practice.scrapingcentral.com/products/38-charcoal-ceramic-bag
 C108-00039,Slate Walnut Desk,Not displayed,91.23,4.8,In stock,4,https://practice.scrapingcentral.com/products/39-slate-walnut-desk
 C108-00040,Yellow Wooden Cable,Not displayed,113.68,3.6,In stock,4,https://practice.scrapingcentral.com/products/40-yellow-wooden-cable
-C108-00041,Indigo Steel Cushion,Not displayed,147.4,4,In stock,4,https://practice.scrapingcentral.com/products/41-indigo-steel-cushion
+C108-00041,Indigo Steel Cushion,Not displayed,147.4,4.0,In stock,4,https://practice.scrapingcentral.com/products/41-indigo-steel-cushion
 C108-00042,Yellow Linen Plate,Not displayed,73.12,4.8,In stock,4,https://practice.scrapingcentral.com/products/42-yellow-linen-plate
 C108-00043,Yellow Bamboo Bowl,Not displayed,21.49,4.9,In stock,4,https://practice.scrapingcentral.com/products/43-yellow-bamboo-bowl
 C108-00044,Sand Walnut Bag,Not displayed,82.86,3.6,In stock,4,https://practice.scrapingcentral.com/products/44-sand-walnut-bag
